@@ -7,7 +7,7 @@ Al-Huson University College · Al-Balqa Applied University (BAU) · June 2026
 
 ## Team
 
-- Doaa Rababa
+- Doaa Rababah
 - Tamara Qawasmeh
 - Batool Khatatbeh
 
